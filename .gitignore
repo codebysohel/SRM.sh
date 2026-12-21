@@ -1,0 +1,12 @@
+node_modules/
+dist/
+checks/
+*.log
+__pycache__/
+.env*
+private/
+.venv/
+*.sqlite3*
+*.zip
+/Website/
+/Ctf-background.jpeg

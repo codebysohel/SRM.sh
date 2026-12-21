@@ -1,0 +1,4 @@
+destination/** -text
+game/ai/** -text
+*.woff2 binary
+*.png binary

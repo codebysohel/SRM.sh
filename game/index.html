@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080f11"><title>SRM.sh — Sysadmin CTF</title>
+<link rel="icon" href="icon.svg"><link rel="preload" href="fonts/title.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="art/ctf.jpeg"><link rel="stylesheet" href="game.css"><script type="module" src="main.js"></script>
+</head><body data-scene="menu">
+<div id="sky"></div><canvas id="road" aria-hidden="true"></canvas>
+<header><button class="brand" id="home" aria-label="SRM.sh main menu"><img src="icon.svg" alt="">SRM.sh</button>
+<div id="status" hidden><span id="flags">0/3</span> FLAGS <time>02:00</time></div>
+<div class="controls"><button id="mute" aria-pressed="false" title="Toggle audio"><svg viewBox="0 0 24 24"><path d="M3 10v4m5-9v14m5-16v18m5-14v10m4-7v4"/></svg><span>Sound off</span></button><button id="options" aria-label="Settings" title="Settings"><svg viewBox="0 0 24 24"><path d="M2 6h4m5 0h11M2 18h11m5 0h4"/><circle cx="8.5" cy="6" r="2.5"/><circle cx="15.5" cy="18" r="2.5"/></svg></button></div></header>
+<main>
+<section id="menu">
+<div class="eyebrow"><i></i> SYSTEM ADMINISTRATOR CTF</div>
+<h1>SRM<em>.sh</em></h1>
+<p>Three districts. Three flags. Restore the city network to unlock Sohel’s website.</p>
+<div class="meta"><span><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 13V8M9 2h6m3 5 2-2"/></svg> 02:00</span><span><b class="bars"></b> HARD</span><span><svg viewBox="0 0 24 24"><path d="M5 22V4q5-4 10 0l5-1v11q-5 2-9-1l-6 1"/></svg> 3 FLAGS</span></div>
+<button class="primary" id="start">Start mission <span>❯❯</span></button>
+<button class="link" id="how"><b>?</b> How to play</button>
+</section>
+<section id="drive" hidden><div class="location"><div class="eyebrow" id="leg"></div><h2 id="district"></h2></div>
+<div class="driving"><div id="odometer"></div><progress max="1" value="0"></progress><div class="steer"><button aria-label="Steer left" data-lane="-1">←</button><span>Steer through the gates</span><button aria-label="Steer right" data-lane="1">→</button></div></div></section>
+<section id="task" hidden></section><section id="finish" hidden aria-labelledby="restored">
+<div class="handoff">
+<div class="art"><img src="art/ctf.jpeg" alt="CTFd" width="1920" height="1080"></div>
+<div class="eyebrow">SRM.sh &nbsp; / &nbsp; 3 of 3 flags</div>
+<h2 id="restored" tabindex="-1">Network restored</h2>
+<p></p>
+<div class="transfer" aria-hidden="true"></div>
+<a href="portfolio/">Opening Sohel’s website →</a>
+</div></section>
+</main>
+<footer><div class="mark"><span></span> PORT MERIDIAN <i>/</i> <b id="area">SOUTH FREEWAY</b></div>
+<button id="radio" aria-controls="chat" aria-expanded="false"><img src="art/relay.png" alt=""><span><small>AI DISPATCH</small>Ask Relay</span><svg viewBox="0 0 24 24"><path d="M3 4h18v13H9l-6 4zM7 9h10M7 13h6"/></svg></button></footer>
+<aside id="chat" aria-label="Relay chat" hidden><div class="cap"><img src="art/relay.png" alt=""><div>RELAY<small id="model">Mission guide</small></div><button aria-label="Close chat" id="closeChat">×</button></div><div id="messages" role="log" aria-live="polite"></div><div id="quick"></div><form id="send"><input id="question" aria-label="Message Relay" maxlength="320" placeholder="Ask about this mission…" required autocomplete="off"><button aria-label="Send message">➤</button></form></aside>
+<dialog id="modal"><button id="dismiss" aria-label="Close">×</button><div id="info"></div></dialog>
+<noscript>Turn on JavaScript for the mission or <a href="portfolio/">open the destination</a>.</noscript>
+</body></html>
